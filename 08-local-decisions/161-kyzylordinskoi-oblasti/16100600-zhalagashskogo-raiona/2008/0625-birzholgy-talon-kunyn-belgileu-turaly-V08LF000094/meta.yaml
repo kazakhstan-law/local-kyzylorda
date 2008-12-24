@@ -20,3 +20,12 @@ version_date:
   kaz: 2008-06-25
 source:
   kaz: https://zan.gov.kz/client/#!/doc/40250/kaz/25.06.2008
+repealed_on: 2009-02-03
+repealed_by:
+  code: '43571'
+  key: V08LF000115
+  requisite: Решение от 24.12.2008 №13-9, Маслихат Жалагашского района
+  title:
+    rus: Біржолғы талон құнын белгілеу туралы
+    kaz: Біржолғы талон құнын белгілеу туралы
+  link: https://zan.gov.kz/client/#!/doc/43571/rus
