@@ -20,3 +20,12 @@ version_date:
   kaz: 2008-01-29
 source:
   kaz: https://zan.gov.kz/client/#!/doc/38015/kaz/29.01.2008
+repealed_on: 2009-01-13
+repealed_by:
+  code: '43255'
+  key: V08L0004217
+  requisite: Решение от 26.12.2008 №121, Маслихат Кызылординской области
+  title:
+    rus: Қоршаған ортаға эмиссия үшін төлемақының ставкаларын бекіту туралы
+    kaz: Қоршаған ортаға эмиссия үшін төлемақының ставкаларын бекіту туралы
+  link: https://zan.gov.kz/client/#!/doc/43255/rus
