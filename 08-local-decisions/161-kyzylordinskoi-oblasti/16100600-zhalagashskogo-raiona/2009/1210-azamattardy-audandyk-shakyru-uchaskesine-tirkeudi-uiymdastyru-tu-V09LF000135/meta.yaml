@@ -20,3 +20,12 @@ version_date:
   kaz: 2009-12-10
 source:
   kaz: https://zan.gov.kz/client/#!/doc/49599/kaz/10.12.2009
+repealed_on: 2011-01-11
+repealed_by:
+  code: '56586'
+  key: V10LF000174
+  requisite: Решение от 10.12.2010 №69, Акимат Жалагашского района
+  title:
+    rus: Азаматтарды аудандық шақыру учаскесіне тіркеуді ұйымдастыру туралы
+    kaz: Азаматтарды аудандық шақыру учаскесіне тіркеуді ұйымдастыру туралы
+  link: https://zan.gov.kz/client/#!/doc/56586/rus
