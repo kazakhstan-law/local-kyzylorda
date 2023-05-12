@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/106918/kaz/27.09.2016
   rus: https://zan.gov.kz/client/#!/doc/106918/rus/27.09.2016
+repealed_on: 2023-05-17
+repealed_by:
+  code: '181385'
+  key: G23LE00045M
+  requisite: Решение Кармакшинского районного маслихата Кызылординской области от 12 мая 2023 года № 45
+  title:
+    rus: Об утверждении регламента Кармакшинского районного маслихата
+    kaz: Қармақшы аудандық мәслихатының регламентін бекіту туралы
+  link: https://zan.gov.kz/client/#!/doc/181385/rus
