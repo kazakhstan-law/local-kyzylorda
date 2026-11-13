@@ -1,0 +1,25 @@
+key: G26LA00051B
+akn: /akn/kz/act/2026-11-13/G26LA00051B
+act_code: '232515'
+requisite: Решение акима города Кызылорда Кызылординской области от 13 ноября 2026 года № 51
+title:
+  rus: «Об объявлении чрезвычайной ситуации техногенного характера объектового масштаба»
+  kaz: «Объектілік масштабтағы техногендік сипаттағы төтенше жағдай жариялау туралы»
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-11-13
+in_force_from: 2026-11-21
+approved_by:
+- '161002000003'
+versions:
+- date: 2026-11-13
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-11-13
+  rus: 2026-11-13
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/232515/kaz/13.11.2026
+  rus: https://zan.gov.kz/client/#!/doc/232515/rus/13.11.2026
