@@ -59,17 +59,24 @@ versions:
   cause:
     code: '229717'
     key: G26L000266M
+- date: 2026-12-08
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '233139'
+    key: G26L000008M
 version_date:
-  kaz: 2026-08-28
-  rus: 2026-08-28
+  kaz: 2026-12-08
+  rus: 2026-12-08
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/218797/kaz/28.08.2026
-  rus: https://zan.gov.kz/client/#!/doc/218797/rus/28.08.2026
+  kaz: https://zan.gov.kz/client/#!/doc/218797/kaz/08.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/218797/rus/08.12.2026
 caused_by:
-  code: '229717'
-  key: G26L000266M
-  requisite: Решение Кызылординского областного маслихата от 28 августа 2026 года № 266
+  code: '233139'
+  key: G26L000008M
+  requisite: Решение Кызылординского областного маслихата от 8 декабря 2026 года № 8
   title:
     rus: О внесении изменений в решение Кызылординского областного маслихата от 9 декабря 2025 года № 199 «Об областном бюджете на 2026-2028 годы»
     kaz: «2026-2028 жылдарға арналған облыстық бюджет туралы» Қызылорда облыстық мәслихатының 2025 жылғы 9 желтоқсандағы № 199 шешіміне өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/229717/rus
+  link: https://zan.gov.kz/client/#!/doc/233139/rus
