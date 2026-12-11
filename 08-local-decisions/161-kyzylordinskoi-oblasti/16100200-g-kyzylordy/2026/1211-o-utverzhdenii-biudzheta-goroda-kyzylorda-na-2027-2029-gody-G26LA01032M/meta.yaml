@@ -1,0 +1,25 @@
+key: G26LA01032M
+akn: /akn/kz/act/2026-12-11/G26LA01032M
+act_code: '234316'
+requisite: Решение Кызылординского городского маслихата Кызылординской области от 11 декабря 2026 года № 10-3/2
+title:
+  rus: О утверждении бюджета города Кызылорда на 2027-2029 годы
+  kaz: 2027-2029 жылдарға арналған Қызылорда қаласының бюджетін бекіту туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-11
+in_force_from: 2027-01-01
+approved_by:
+- '161002000002'
+versions:
+- date: 2026-12-11
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-11
+  rus: 2026-12-11
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234316/kaz/11.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234316/rus/11.12.2026
